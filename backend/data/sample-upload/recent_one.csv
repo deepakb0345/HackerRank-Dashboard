@@ -1,0 +1,131 @@
+Problem,Name,ID,Language,Time,Score,Status
+Sparse Arrays,sec22cs025,,C++,48,0,Compilation Error
+Linked List Print,sec22cs025,,C++,49,15,Wrong Answer
+Sparse Arrays,sec22cs055,,C,52,30,Solved
+Linked List Print,sec22cs055,,Python,46,0,Compilation Error
+Sparse Arrays,sec22cs001,,Python,57,0,Compilation Error
+Linked List Print,sec22cs001,,C++,39,5,Wrong Answer
+Sparse Arrays,sec22cs022,,Java,33,0,Compilation Error
+Linked List Print,sec22cs022,,C++,42,0,Compilation Error
+Sparse Arrays,sec22cs074,,Python,31,40,Solved
+Linked List Print,sec22cs074,,C,21,10,Wrong Answer
+Sparse Arrays,sec22cs026,,C++,11,10,Wrong Answer
+Linked List Print,sec22cs026,,Java,36,0,Compilation Error
+Sparse Arrays,sec22cs075,,Python,35,40,Solved
+Linked List Print,sec22cs075,,Java,32,40,Solved
+Sparse Arrays,sec22cs002,,C,20,40,Solved
+Linked List Print,sec22cs002,,C++,57,15,Wrong Answer
+Sparse Arrays,sec22cs028,,Java,28,0,Compilation Error
+Linked List Print,sec22cs028,,Python,31,40,Solved
+Sparse Arrays,sec22cs036,,Python,5,30,Solved
+Linked List Print,sec22cs036,,C++,35,0,Compilation Error
+Sparse Arrays,sec22cs064,,Python,60,5,Wrong Answer
+Linked List Print,sec22cs064,,Java,26,5,Wrong Answer
+Sparse Arrays,sec22cs052,,C++,26,10,Wrong Answer
+Linked List Print,sec22cs052,,Java,10,0,Compilation Error
+Sparse Arrays,sec22cs045,,C++,57,15,Wrong Answer
+Linked List Print,sec22cs045,,C,40,0,Compilation Error
+Sparse Arrays,sec22cs060,,Python,6,0,Compilation Error
+Linked List Print,sec22cs060,,C,40,0,Compilation Error
+Sparse Arrays,sec22cs080,,Python,52,15,Wrong Answer
+Linked List Print,sec22cs080,,Java,11,30,Solved
+Sparse Arrays,sec22cs077,,Java,58,40,Solved
+Linked List Print,sec22cs077,,C++,22,5,Wrong Answer
+Sparse Arrays,sec22cs009,,Python,10,0,Compilation Error
+Linked List Print,sec22cs009,,Java,39,5,Wrong Answer
+Sparse Arrays,sec22cs088,,Python,17,15,Wrong Answer
+Linked List Print,sec22cs088,,C++,30,0,Compilation Error
+Sparse Arrays,sec22cs039,,Java,11,5,Wrong Answer
+Linked List Print,sec22cs039,,Python,48,30,Solved
+Sparse Arrays,sec22cs078,,C++,45,0,Compilation Error
+Linked List Print,sec22cs078,,C,26,15,Wrong Answer
+Sparse Arrays,sec22cs042,,Java,20,30,Solved
+Linked List Print,sec22cs042,,C++,17,5,Wrong Answer
+Sparse Arrays,sec22cs062,,Java,43,40,Solved
+Linked List Print,sec22cs062,,C++,42,0,Compilation Error
+Sparse Arrays,sec22cs083,,C++,47,0,Compilation Error
+Linked List Print,sec22cs083,,Java,38,30,Solved
+Sparse Arrays,sec22cs005,,Java,13,0,Compilation Error
+Linked List Print,sec22cs005,,C++,60,0,Compilation Error
+Sparse Arrays,sec22cs057,,Python,20,0,Compilation Error
+Linked List Print,sec22cs057,,C,36,0,Compilation Error
+Sparse Arrays,sec22cs040,,C++,25,40,Solved
+Linked List Print,sec22cs040,,Python,58,10,Solved
+Sparse Arrays,sec22cs014,,Python,35,10,Solved
+Linked List Print,sec22cs014,,Python,56,15,Wrong Answer
+Sparse Arrays,sec22cs059,,Python,60,0,Compilation Error
+Linked List Print,sec22cs059,,C++,24,15,Wrong Answer
+Sparse Arrays,sec22cs076,,Java,33,0,Compilation Error
+Linked List Print,sec22cs076,,Python,44,20,Solved
+Sparse Arrays,sec22cs073,,C,14,40,Solved
+Linked List Print,sec22cs073,,C++,50,10,Wrong Answer
+Sparse Arrays,sec22cs004,,Java,35,5,Wrong Answer
+Linked List Print,sec22cs004,,C,33,20,Solved
+Sparse Arrays,sec22cs056,,C,18,10,Wrong Answer
+Linked List Print,sec22cs056,,Java,42,0,Compilation Error
+Sparse Arrays,sec22cs008,,Python,40,10,Wrong Answer
+Linked List Print,sec22cs008,,Java,43,30,Solved
+Sparse Arrays,sec22cs050,,C,37,0,Compilation Error
+Linked List Print,sec22cs050,,Python,22,0,Compilation Error
+Sparse Arrays,sec22cs089,,Java,31,5,Wrong Answer
+Linked List Print,sec22cs089,,C++,53,15,Wrong Answer
+Sparse Arrays,sec22cs011,,Java,27,5,Wrong Answer
+Linked List Print,sec22cs011,,Python,42,0,Compilation Error
+Sparse Arrays,sec22cs018,,C,45,0,Compilation Error
+Linked List Print,sec22cs018,,C++,30,20,Solved
+Sparse Arrays,sec22cs035,,Java,11,5,Wrong Answer
+Linked List Print,sec22cs035,,C++,50,15,Wrong Answer
+Sparse Arrays,sec22cs032,,C++,17,0,Compilation Error
+Linked List Print,sec22cs032,,C++,32,5,Wrong Answer
+Sparse Arrays,sec22cs086,,C++,11,30,Solved
+Linked List Print,sec22cs086,,Python,26,10,Solved
+Sparse Arrays,sec22cs070,,Java,38,15,Wrong Answer
+Linked List Print,sec22cs070,,Java,10,20,Solved
+Sparse Arrays,sec22cs029,,C,56,20,Solved
+Linked List Print,sec22cs029,,C,11,0,Compilation Error
+Sparse Arrays,sec22cs046,,Java,54,20,Solved
+Linked List Print,sec22cs046,,C,39,0,Compilation Error
+Sparse Arrays,sec22cs049,,C++,44,0,Compilation Error
+Linked List Print,sec22cs049,,Java,57,5,Wrong Answer
+Sparse Arrays,sec22cs020,,Python,54,20,Solved
+Linked List Print,sec22cs020,,C++,24,30,Solved
+Sparse Arrays,sec22cs030,,Java,12,30,Solved
+Linked List Print,sec22cs030,,C++,9,5,Wrong Answer
+Sparse Arrays,sec22cs053,,C,19,5,Wrong Answer
+Linked List Print,sec22cs053,,Java,25,10,Solved
+Sparse Arrays,sec22cs090,,Java,8,30,Solved
+Linked List Print,sec22cs090,,Python,42,0,Compilation Error
+Sparse Arrays,sec22cs024,,Java,41,20,Solved
+Linked List Print,sec22cs024,,C,11,0,Compilation Error
+Sparse Arrays,sec22cs037,,C,37,10,Solved
+Linked List Print,sec22cs037,,Python,19,30,Solved
+Sparse Arrays,sec22cs058,,Java,5,0,Compilation Error
+Linked List Print,sec22cs058,,C,56,10,Solved
+Sparse Arrays,sec22cs044,,Java,21,15,Wrong Answer
+Linked List Print,sec22cs044,,C,22,10,Solved
+Sparse Arrays,sec22cs003,,Java,54,0,Compilation Error
+Linked List Print,sec22cs003,,C++,5,10,Wrong Answer
+Sparse Arrays,sec22cs085,,Python,25,30,Solved
+Linked List Print,sec22cs085,,C++,21,10,Solved
+Sparse Arrays,sec22cs023,,Python,17,30,Solved
+Linked List Print,sec22cs023,,C++,14,5,Wrong Answer
+Sparse Arrays,sec22cs051,,Python,50,30,Solved
+Linked List Print,sec22cs051,,C++,31,0,Compilation Error
+Sparse Arrays,sec22cs048,,Python,44,15,Wrong Answer
+Linked List Print,sec22cs048,,Java,27,30,Solved
+Sparse Arrays,sec22cs033,,Python,19,10,Wrong Answer
+Linked List Print,sec22cs033,,Java,20,10,Wrong Answer
+Sparse Arrays,sec22cs054,,C,9,0,Compilation Error
+Linked List Print,sec22cs054,,Java,10,15,Wrong Answer
+Sparse Arrays,sec22cs047,,C++,9,15,Wrong Answer
+Linked List Print,sec22cs047,,C++,7,0,Compilation Error
+Sparse Arrays,sec22cs087,,Java,33,15,Wrong Answer
+Linked List Print,sec22cs087,,C,31,0,Compilation Error
+Sparse Arrays,sec22cs012,,Python,19,0,Compilation Error
+Linked List Print,sec22cs012,,C,16,10,Solved
+Sparse Arrays,sec22cs010,,C++,59,15,Wrong Answer
+Linked List Print,sec22cs010,,Python,60,10,Solved
+Sparse Arrays,sec22cs027,,C++,38,40,Solved
+Linked List Print,sec22cs027,,C,33,10,Solved
+Sparse Arrays,sec22cs031,,C++,34,10,Solved
+Linked List Print,sec22cs031,,Python,32,5,Wrong Answer

@@ -1,0 +1,6 @@
+Problem,Name,Language,Time,Score,Status
+Balanced Brackets,sec22cs104,python3,317,25,Accepted
+Balanced Brackets,sec22cs104,python3,314,8.33,Runtime Error
+Two Strings,sec22cs104,python3,305,20,Accepted
+Balanced Brackets,sec22cs105,cpp,290,0,Wrong Answer
+Two Strings,sec22cs105,cpp,295,25,Accepted
